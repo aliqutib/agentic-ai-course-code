@@ -1,0 +1,20 @@
+{
+  "name": "langgraph_agent",
+  "version": "1.0.0",
+  "description": "for practcing ai agents in langgraph",
+  "license": "ISC",
+  "author": "ali qutib jr",
+  "type": "module",
+  "main": "index.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.5.7",
+    "@langchain/langgraph": "^1.8.2",
+    "@langchain/openrouter": "^0.4.31",
+    "@langchain/tavily": "^1.2.2",
+    "@openrouter/sdk": "^1.5.290",
+    "dotenv": "^18.0.10"
+  }
+}
